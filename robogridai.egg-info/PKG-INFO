@@ -1,0 +1,44 @@
+Metadata-Version: 2.4
+Name: robogridai
+Version: 0.1.0
+Summary: A Mixed Edge AI framework designed for robotics, industrial vision, and energy systems.
+Author-email: RoboGridAI Team <team@robogridai.com>
+Project-URL: Homepage, https://github.com/robogridai/robogridai
+Classifier: Programming Language :: Python :: 3
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Operating System :: OS Independent
+Requires-Python: >=3.8
+Description-Content-Type: text/markdown
+Requires-Dist: pytest>=7.0.0
+Requires-Dist: torch>=2.0.0
+Requires-Dist: torchvision>=0.15.0
+Requires-Dist: numpy>=1.21.0
+Requires-Dist: opencv-python-headless>=4.5.3
+Requires-Dist: pymodbus>=3.0.0
+
+# RoboGridAI – Mixed Edge AI Framework
+
+RoboGridAI is a problem-oriented and production-first Mixed Edge Artificial Intelligence framework designed to simplify the development, deployment, and operation of intelligent systems at the edge.
+
+## Features
+- Inbuilt AI intelligence for vision, robotics, and energy systems
+- AutoML engine with smart defaults and minimal configuration
+- Edge-first architecture with real-time inference scheduling
+- Native integration with industrial protocols (PLC, CAN, UART, Modbus)
+- One-line deployment to edge hardware
+
+## Installation
+
+```bash
+pip install robogridai
+```
+
+## Quickstart
+
+```python
+from robogridai.vision.defect_detection import DefectDetector
+
+detector = DefectDetector(config="edge_infer_default")
+results = detector.infer_image("product.jpg")
+print(results)
+```
